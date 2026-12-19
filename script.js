@@ -12,9 +12,20 @@ btn.addEventListener("click", () => {
 
 function Display() {
     output.innerHTML = "";
-    usernames.map((data) => {
+    usernames.map((data, index) => {
         let ul = document.createElement("ul")
+        let Delete = document.createElement("button");
         output.append(ul);
+        output.append(Delete);
+        Delete.textContent = "Delete";
         ul.innerHTML += `<li>${data}</li>`
+
+        function Deletename() {
+            usernames.splice(index, 1)
+            Display()
+        }
+        Delete.addEventListener("click", Deletename);
     })
+
 }
+
