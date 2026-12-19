@@ -8,6 +8,7 @@ btn.addEventListener("click", () => {
     usernames.push(Username)
     console.log(usernames)
     Display()
+    Name.value ="";
 })
 
 function Display() {
@@ -19,6 +20,7 @@ function Display() {
         output.append(Delete);
         Delete.textContent = "Delete";
         ul.innerHTML += `<li>${data}</li>`
+       
 
         function Deletename() {
             usernames.splice(index, 1)
