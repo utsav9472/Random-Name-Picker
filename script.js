@@ -5,7 +5,7 @@ let showname = document.getElementById("showname");
 let namebtn = document.getElementById("namebtn");
 
 let usernames = [];
-
+// =============================add user in array==================================
 btn.addEventListener("click", () => {
     let Username = Name.value;
     usernames.push(Username)
