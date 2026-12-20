@@ -20,7 +20,7 @@ This project is created to practise JavaScript fundamentals, DOM manipulation, a
 
 - HTML5
 - CSS3
-- JavaScript (Vanilla JavaScript)
+- JavaScript
 
 ## JavaScript Concepts Covered
 
