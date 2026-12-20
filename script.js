@@ -10,28 +10,39 @@ btn.addEventListener("click", () => {
     let Username = Name.value;
     usernames.push(Username)
     console.log(usernames)
-    Display(),
+    Display()
     Name.value = "";
 })
-
- function Display () {
-    setTimeout( ()=> {
+// ===============================show array's username ==========================
+function Display() {
     output.innerHTML = "";
     usernames.map((data, index) => {
-        let ul = document.createElement("ul");
+        let ul = document.createElement("ul")
         let Delete = document.createElement("button");
         output.append(ul);
         output.append(Delete);
         Delete.textContent = "Delete";
         ul.innerHTML += `<li>${data}</li>`
 
+        // =================================remove name function=================================
         function Deletename() {
             usernames.splice(index, 1)
             Display()
         }
         Delete.addEventListener("click", Deletename);
     })
-},3000)}
+}
 
-// namebtn.addEventListener("click")
+// ===========================Random name select function =============================
+
+namebtn.addEventListener("click", () => {
+    let randomindex = Math.floor(Math.random() * usernames.length)
+    let randomname = usernames[randomindex];
+    Displayname()
+    // ============================Show random name =====================================
+    function Displayname() {
+        showname.innerHTML += `<h2>Name : ${randomname}</h2>`
+    }
+
+})
 
