@@ -67,5 +67,5 @@ The main objective of this project is to understand how JavaScript interacts wit
 
 ---
 
-**Project Status:** Running 
+**Project Status:** Running.
 **Developed for:** JavaScript Practice Project
